@@ -1,3 +1,8 @@
+   cd C:\Users\WALTON\.cursor\dental-clinic
+   npm run dev
+
+
+
 # BrightSmile Dental Clinic Website
 
 A modern, professional dental clinic website built with **Next.js (App Router)**, **Tailwind CSS**, **lucide-react**, and **framer-motion**.
